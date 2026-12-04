@@ -1,0 +1,11 @@
+beautifulsoup4>=4.15.0
+ddgs>=9.16.1
+langchain-core>=1.9.0
+langchain-nvidia-ai-endpoints>=1.5.0
+langchain-text-splitters>=1.2.0
+langgraph>=1.2.25
+pypdf>=7.2.0
+python-dotenv>=1.2.4
+requests>=2.34.2
+rich>=15.0.0
+streamlit>=1.68.0
